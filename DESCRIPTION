@@ -1,22 +1,12 @@
-Package: TADssf3D
-Title: What the Package Does (One Line, Title Case)
-Version: 0.0.0.9000
-Authors@R: 
-    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
-Description: What the package does (one paragraph).
-License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
-    license
-Config/roxygen2/version: 8.1.1
+Package: TADmorph3D
+Type: Package
+Title: Directional TAD Boundary Analysis and Differential Cis-Contact Mapping
+Version: 0.1.0
+Authors@R: person("Xiao-jian", "Cao", email = "retribution101001@gmail.com", role = c("aut", "cre"))
+Description: Compares topologically associating domain boundaries across two Hi-C maps. Matches boundary
+            coordinates, classifies local geometric events, and links boundary changes to differential cis
+            contacts and regulatory elements.
+License: MIT + file LICENSE
 Encoding: UTF-8
-Roxygen: list(markdown = TRUE)
-Imports: 
-    dplyr,
-    GenomicRanges,
-    ggplot2,
-    HiCcompare,
-    IRanges,
-    magrittr,
-    rtracklayer,
-    SpectralTAD,
-    strawr
-RoxygenNote: 7.2.3
+Imports: strawr, SpectralTAD, HiCcompare, stats, utils
+Suggests: ggplot2, IRanges, S4Vectors
