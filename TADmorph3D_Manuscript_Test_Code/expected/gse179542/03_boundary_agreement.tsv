@@ -1,0 +1,10 @@
+chr	method_a	method_b	tolerance_bins	tolerance_bp	calls_a	calls_b	matched_pairs	calls_only_a	calls_only_b	jaccard_style_agreement
+8	TADmorph3D geometry_only	TADmorph3D insulation	0	0	184	44	8	176	36	0.0363636363636364
+8	TADmorph3D geometry_only	TADmorph3D insulation	1	50000	184	44	9	175	35	0.0410958904109589
+8	TADmorph3D geometry_only	TADmorph3D insulation	2	100000	184	44	11	173	33	0.0506912442396313
+8	TADmorph3D geometry_only	TADCompare native	0	0	184	121	23	161	98	0.0815602836879433
+8	TADmorph3D geometry_only	TADCompare native	1	50000	184	121	27	157	94	0.0971223021582734
+8	TADmorph3D geometry_only	TADCompare native	2	100000	184	121	31	153	90	0.113138686131387
+8	TADmorph3D insulation	TADCompare native	0	0	44	121	18	26	103	0.122448979591837
+8	TADmorph3D insulation	TADCompare native	1	50000	44	121	21	23	100	0.145833333333333
+8	TADmorph3D insulation	TADCompare native	2	100000	44	121	23	21	98	0.161971830985915

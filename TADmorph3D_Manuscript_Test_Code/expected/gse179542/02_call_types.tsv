@@ -1,0 +1,14 @@
+chr	method	label	count
+8	TADmorph3D geometry_only	fusion	7
+8	TADmorph3D geometry_only	separation	8
+8	TADmorph3D geometry_only	shift	13
+8	TADmorph3D geometry_only	complex	28
+8	TADmorph3D insulation	fusion	18
+8	TADmorph3D insulation	separation	0
+8	TADmorph3D insulation	shift	0
+8	TADmorph3D insulation	complex	1
+8	TADCompare native	Merge	3
+8	TADCompare native	Split	20
+8	TADCompare native	Shifted	23
+8	TADCompare native	Complex	53
+8	TADCompare native	Strength Change	22

@@ -1,0 +1,15 @@
+Source: Da-Inn Lee and Sushmita Roy
+Examining the dynamics of three-dimensional genome organization with multitask matrix factorization.
+Genome Research 35:1179–1193 (2025). https://doi.org/10.1101/gr.279930.124
+Zenodo archive: https://doi.org/10.5281/zenodo.14590725
+License: Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+
+The two files are unchanged extracts from:
+Supplemental_Code_S2.tgz
+  TGIF_evaluation_scripts_by_figure/Fig2A_and_SuppFig3A/simulated.bed
+  TGIF_evaluation_scripts_by_figure/Fig2A_and_SuppFig3A/true_boundaries.txt
+
+simulated.bed has the 4,268 40-kb bins used in the paper's simulation.
+true_boundaries.txt has one row per BED bin and one column per task.
+The script generates new contact counts using these reference boundaries.

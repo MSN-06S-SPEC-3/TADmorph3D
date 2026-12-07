@@ -1,0 +1,6 @@
+condition	truth	recovered_by_pre_tads	missing_from_candidate_union	candidate_without_finite_pre_tads_score	candidate_scored_but_absent_from_frame	present_in_frame_without_differential_call
+noise_0.1	332	272	21	0	0	39
+noise_0.2	332	277	17	0	0	38
+noise_0.3	332	272	25	0	0	35
+noise_0.4	332	274	20	0	0	38
+all_noise_levels	1328	1095	83	0	0	150

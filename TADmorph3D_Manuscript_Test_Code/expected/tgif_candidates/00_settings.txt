@@ -1,0 +1,13 @@
+TGIF truth resimulation. Full input bins except first bin. Exact coordinate matching.
+Each point is a pair-coordinate observation. Pairs can share the same simulated maps.
+Native and pre_tads runs use TAD_Frame calls; both retain Strength Change for comparability.
+The posthoc arm restricts native calls to the union of SpectralTAD right endpoints.
+The pre_tads arm passes the two independent SpectralTAD domain lists to TADCompare.
+Pre-specified candidates are the union of right endpoints on the evaluation grid.
+Native and pre_tads are run on identical matrices with the same settings and RNG state.
+Distance summaries are descriptive. Scoring uses exact coordinate matches.
+TADmorph3D is evaluated at the original default insulation contrast 0.35 only.
+Seed: 2026
+Resolution: 40000
+Pipeline MD5: a8d909fa621f6fb0b12be2a497055020
+Versions: TADCompare 1.24.0, SpectralTAD 1.30.0

@@ -1,0 +1,31 @@
+condition	call_type	unmatched	within_1_bin_of_changed_truth	within_2_bins_of_changed_truth	within_5_bins_of_changed_truth	exactly_at_shared_truth	in_candidate_union	retained_with_pre_tads	also_called_by_tadmorph3d
+noise_0.1	Shifted	265	13	32	108	39	71	71	0
+noise_0.1	Complex	253	0	2	9	24	76	76	0
+noise_0.1	Merge	89	0	0	0	4	22	22	0
+noise_0.1	Other / unavailable	1	0	0	0	0	0	0	0
+noise_0.1	Split	100	0	0	1	5	26	26	0
+noise_0.1	Strength Change	14	0	0	0	14	14	14	0
+noise_0.2	Shifted	231	28	56	116	29	75	75	0
+noise_0.2	Complex	250	0	3	7	23	79	79	0
+noise_0.2	Merge	109	0	0	1	6	28	28	0
+noise_0.2	Other / unavailable	2	0	0	0	0	0	0	0
+noise_0.2	Split	109	0	0	0	11	28	28	0
+noise_0.2	Strength Change	11	0	0	0	11	11	11	0
+noise_0.3	Shifted	263	24	44	105	24	75	75	0
+noise_0.3	Complex	268	0	0	15	39	85	85	0
+noise_0.3	Merge	92	0	0	0	5	32	32	0
+noise_0.3	Other / unavailable	5	0	0	0	0	0	0	0
+noise_0.3	Split	108	0	0	3	11	32	32	0
+noise_0.3	Strength Change	18	0	0	1	17	18	17	0
+noise_0.4	Shifted	308	17	40	112	36	89	89	1
+noise_0.4	Complex	266	0	3	11	32	80	80	0
+noise_0.4	Merge	90	0	0	3	4	26	26	0
+noise_0.4	Other / unavailable	2	0	0	0	0	0	0	0
+noise_0.4	Split	94	0	0	0	9	27	27	0
+noise_0.4	Strength Change	26	0	0	1	26	26	26	0
+all_noise_levels	Shifted	1067	82	172	441	128	310	310	1
+all_noise_levels	Complex	1037	0	8	42	118	320	320	0
+all_noise_levels	Merge	380	0	0	4	19	108	108	0
+all_noise_levels	Other / unavailable	10	0	0	0	0	0	0	0
+all_noise_levels	Split	411	0	0	4	36	113	113	0
+all_noise_levels	Strength Change	69	0	0	2	68	69	68	0

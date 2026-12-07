@@ -1,0 +1,109 @@
+source	condition	scope	method	tolerance_bins	tp	fp	fn	eligible_bins	truth_sites_evaluated	truth_sites_outside_mask	precision	recall	f1
+four_class_simulation	baseline	baseline_shared_mask	TADCompare	0	56	77	0	4312	56	0	0.421052631578947	1	0.592592592592593
+four_class_simulation	low_depth_weak_domains	baseline_shared_mask	TADCompare	0	54	151	2	4309	56	0	0.263414634146341	0.964285714285714	0.413793103448276
+TGIF_truth_resimulation	tgif_noise_0.1	baseline_shared_mask	TADCompare	0	268	700	41	25399	309	23	0.276859504132231	0.867313915857605	0.419733750978857
+TGIF_truth_resimulation	tgif_noise_0.2	baseline_shared_mask	TADCompare	0	253	683	42	25331	295	37	0.270299145299145	0.857627118644068	0.411047928513404
+TGIF_truth_resimulation	tgif_noise_0.3	baseline_shared_mask	TADCompare	0	262	728	35	25300	297	35	0.264646464646465	0.882154882154882	0.407148407148407
+TGIF_truth_resimulation	tgif_noise_0.4	baseline_shared_mask	TADCompare	0	264	755	42	25342	306	26	0.259077526987242	0.862745098039216	0.398490566037736
+four_class_simulation	baseline	full_input	TADCompare	0	56	77	0	4312	56	0	0.421052631578947	1	0.592592592592593
+four_class_simulation	low_depth_weak_domains	full_input	TADCompare	0	54	151	2	4312	56	0	0.263414634146341	0.964285714285714	0.413793103448276
+TGIF_truth_resimulation	tgif_noise_0.1	full_input	TADCompare	0	286	722	46	25602	332	0	0.283730158730159	0.86144578313253	0.426865671641791
+TGIF_truth_resimulation	tgif_noise_0.2	full_input	TADCompare	0	282	712	50	25602	332	0	0.283702213279678	0.849397590361446	0.425339366515837
+TGIF_truth_resimulation	tgif_noise_0.3	full_input	TADCompare	0	288	754	44	25602	332	0	0.276391554702495	0.867469879518072	0.419213973799127
+TGIF_truth_resimulation	tgif_noise_0.4	full_input	TADCompare	0	286	786	46	25602	332	0	0.266791044776119	0.86144578313253	0.407407407407407
+four_class_simulation	baseline	joint_evaluable	TADCompare	0	56	74	0	4072	56	0	0.430769230769231	1	0.602150537634409
+four_class_simulation	low_depth_weak_domains	joint_evaluable	TADCompare	0	49	144	2	4029	51	5	0.253886010362694	0.96078431372549	0.401639344262295
+TGIF_truth_resimulation	tgif_noise_0.1	joint_evaluable	TADCompare	0	258	661	39	23211	297	35	0.280739934711643	0.868686868686869	0.424342105263158
+TGIF_truth_resimulation	tgif_noise_0.2	joint_evaluable	TADCompare	0	247	668	42	23509	289	43	0.269945355191257	0.854671280276817	0.410299003322259
+TGIF_truth_resimulation	tgif_noise_0.3	joint_evaluable	TADCompare	0	258	705	35	23910	293	39	0.26791277258567	0.880546075085324	0.410828025477707
+TGIF_truth_resimulation	tgif_noise_0.4	joint_evaluable	TADCompare	0	259	742	41	24390	300	32	0.258741258741259	0.863333333333333	0.39815526518063
+four_class_simulation	baseline	baseline_shared_mask	TADmorph3D (insulation)	0	56	0	0	4312	56	0	1	1	1
+four_class_simulation	low_depth_weak_domains	baseline_shared_mask	TADmorph3D (insulation)	0	51	5	5	4309	56	0	0.910714285714286	0.910714285714286	0.910714285714286
+TGIF_truth_resimulation	tgif_noise_0.1	baseline_shared_mask	TADmorph3D (insulation)	0	290	31	19	25399	309	23	0.903426791277259	0.938511326860841	0.920634920634921
+TGIF_truth_resimulation	tgif_noise_0.2	baseline_shared_mask	TADmorph3D (insulation)	0	282	32	13	25331	295	37	0.898089171974522	0.955932203389831	0.926108374384236
+TGIF_truth_resimulation	tgif_noise_0.3	baseline_shared_mask	TADmorph3D (insulation)	0	286	33	11	25300	297	35	0.896551724137931	0.962962962962963	0.928571428571429
+TGIF_truth_resimulation	tgif_noise_0.4	baseline_shared_mask	TADmorph3D (insulation)	0	286	33	20	25342	306	26	0.896551724137931	0.934640522875817	0.9152
+four_class_simulation	baseline	full_input	TADmorph3D (insulation)	0	56	0	0	4312	56	0	1	1	1
+four_class_simulation	low_depth_weak_domains	full_input	TADmorph3D (insulation)	0	51	5	5	4312	56	0	0.910714285714286	0.910714285714286	0.910714285714286
+TGIF_truth_resimulation	tgif_noise_0.1	full_input	TADmorph3D (insulation)	0	290	31	42	25602	332	0	0.903426791277259	0.873493975903614	0.888208269525268
+TGIF_truth_resimulation	tgif_noise_0.2	full_input	TADmorph3D (insulation)	0	282	32	50	25602	332	0	0.898089171974522	0.849397590361446	0.873065015479876
+TGIF_truth_resimulation	tgif_noise_0.3	full_input	TADmorph3D (insulation)	0	286	33	46	25602	332	0	0.896551724137931	0.86144578313253	0.878648233486943
+TGIF_truth_resimulation	tgif_noise_0.4	full_input	TADmorph3D (insulation)	0	286	33	46	25602	332	0	0.896551724137931	0.86144578313253	0.878648233486943
+four_class_simulation	baseline	joint_evaluable	TADmorph3D (insulation)	0	56	0	0	4072	56	0	1	1	1
+four_class_simulation	low_depth_weak_domains	joint_evaluable	TADmorph3D (insulation)	0	51	5	0	4029	51	5	0.910714285714286	1	0.953271028037383
+TGIF_truth_resimulation	tgif_noise_0.1	joint_evaluable	TADmorph3D (insulation)	0	290	31	7	23211	297	35	0.903426791277259	0.976430976430976	0.938511326860841
+TGIF_truth_resimulation	tgif_noise_0.2	joint_evaluable	TADmorph3D (insulation)	0	282	32	7	23509	289	43	0.898089171974522	0.975778546712803	0.935323383084577
+TGIF_truth_resimulation	tgif_noise_0.3	joint_evaluable	TADmorph3D (insulation)	0	286	33	7	23910	293	39	0.896551724137931	0.976109215017065	0.934640522875817
+TGIF_truth_resimulation	tgif_noise_0.4	joint_evaluable	TADmorph3D (insulation)	0	286	33	14	24390	300	32	0.896551724137931	0.953333333333333	0.924071082390953
+four_class_simulation	baseline	baseline_shared_mask	TADCompare	1	56	77	0	4312	56	0	0.421052631578947	1	0.592592592592593
+four_class_simulation	low_depth_weak_domains	baseline_shared_mask	TADCompare	1	54	151	2	4309	56	0	0.263414634146341	0.964285714285714	0.413793103448276
+TGIF_truth_resimulation	tgif_noise_0.1	baseline_shared_mask	TADCompare	1	269	699	40	25399	309	23	0.277892561983471	0.870550161812298	0.421299921691464
+TGIF_truth_resimulation	tgif_noise_0.2	baseline_shared_mask	TADCompare	1	253	683	42	25331	295	37	0.270299145299145	0.857627118644068	0.411047928513404
+TGIF_truth_resimulation	tgif_noise_0.3	baseline_shared_mask	TADCompare	1	262	728	35	25300	297	35	0.264646464646465	0.882154882154882	0.407148407148407
+TGIF_truth_resimulation	tgif_noise_0.4	baseline_shared_mask	TADCompare	1	264	755	42	25342	306	26	0.259077526987242	0.862745098039216	0.398490566037736
+four_class_simulation	baseline	full_input	TADCompare	1	56	77	0	4312	56	0	0.421052631578947	1	0.592592592592593
+four_class_simulation	low_depth_weak_domains	full_input	TADCompare	1	54	151	2	4312	56	0	0.263414634146341	0.964285714285714	0.413793103448276
+TGIF_truth_resimulation	tgif_noise_0.1	full_input	TADCompare	1	287	721	45	25602	332	0	0.284722222222222	0.864457831325301	0.428358208955224
+TGIF_truth_resimulation	tgif_noise_0.2	full_input	TADCompare	1	282	712	50	25602	332	0	0.283702213279678	0.849397590361446	0.425339366515837
+TGIF_truth_resimulation	tgif_noise_0.3	full_input	TADCompare	1	288	754	44	25602	332	0	0.276391554702495	0.867469879518072	0.419213973799127
+TGIF_truth_resimulation	tgif_noise_0.4	full_input	TADCompare	1	286	786	46	25602	332	0	0.266791044776119	0.86144578313253	0.407407407407407
+four_class_simulation	baseline	joint_evaluable	TADCompare	1	56	74	0	4072	56	0	0.430769230769231	1	0.602150537634409
+four_class_simulation	low_depth_weak_domains	joint_evaluable	TADCompare	1	49	144	2	4029	51	5	0.253886010362694	0.96078431372549	0.401639344262295
+TGIF_truth_resimulation	tgif_noise_0.1	joint_evaluable	TADCompare	1	259	660	38	23211	297	35	0.281828073993471	0.872053872053872	0.425986842105263
+TGIF_truth_resimulation	tgif_noise_0.2	joint_evaluable	TADCompare	1	247	668	42	23509	289	43	0.269945355191257	0.854671280276817	0.410299003322259
+TGIF_truth_resimulation	tgif_noise_0.3	joint_evaluable	TADCompare	1	258	705	35	23910	293	39	0.26791277258567	0.880546075085324	0.410828025477707
+TGIF_truth_resimulation	tgif_noise_0.4	joint_evaluable	TADCompare	1	259	742	41	24390	300	32	0.258741258741259	0.863333333333333	0.39815526518063
+four_class_simulation	baseline	baseline_shared_mask	TADmorph3D (insulation)	1	56	0	0	4312	56	0	1	1	1
+four_class_simulation	low_depth_weak_domains	baseline_shared_mask	TADmorph3D (insulation)	1	56	0	0	4309	56	0	1	1	1
+TGIF_truth_resimulation	tgif_noise_0.1	baseline_shared_mask	TADmorph3D (insulation)	1	290	31	19	25399	309	23	0.903426791277259	0.938511326860841	0.920634920634921
+TGIF_truth_resimulation	tgif_noise_0.2	baseline_shared_mask	TADmorph3D (insulation)	1	282	32	13	25331	295	37	0.898089171974522	0.955932203389831	0.926108374384236
+TGIF_truth_resimulation	tgif_noise_0.3	baseline_shared_mask	TADmorph3D (insulation)	1	286	33	11	25300	297	35	0.896551724137931	0.962962962962963	0.928571428571429
+TGIF_truth_resimulation	tgif_noise_0.4	baseline_shared_mask	TADmorph3D (insulation)	1	292	27	14	25342	306	26	0.915360501567398	0.954248366013072	0.9344
+four_class_simulation	baseline	full_input	TADmorph3D (insulation)	1	56	0	0	4312	56	0	1	1	1
+four_class_simulation	low_depth_weak_domains	full_input	TADmorph3D (insulation)	1	56	0	0	4312	56	0	1	1	1
+TGIF_truth_resimulation	tgif_noise_0.1	full_input	TADmorph3D (insulation)	1	292	29	40	25602	332	0	0.909657320872274	0.879518072289157	0.894333843797856
+TGIF_truth_resimulation	tgif_noise_0.2	full_input	TADmorph3D (insulation)	1	288	26	44	25602	332	0	0.917197452229299	0.867469879518072	0.891640866873065
+TGIF_truth_resimulation	tgif_noise_0.3	full_input	TADmorph3D (insulation)	1	292	27	40	25602	332	0	0.915360501567398	0.879518072289157	0.897081413210445
+TGIF_truth_resimulation	tgif_noise_0.4	full_input	TADmorph3D (insulation)	1	292	27	40	25602	332	0	0.915360501567398	0.879518072289157	0.897081413210445
+four_class_simulation	baseline	joint_evaluable	TADmorph3D (insulation)	1	56	0	0	4072	56	0	1	1	1
+four_class_simulation	low_depth_weak_domains	joint_evaluable	TADmorph3D (insulation)	1	51	5	0	4029	51	5	0.910714285714286	1	0.953271028037383
+TGIF_truth_resimulation	tgif_noise_0.1	joint_evaluable	TADmorph3D (insulation)	1	290	31	7	23211	297	35	0.903426791277259	0.976430976430976	0.938511326860841
+TGIF_truth_resimulation	tgif_noise_0.2	joint_evaluable	TADmorph3D (insulation)	1	282	32	7	23509	289	43	0.898089171974522	0.975778546712803	0.935323383084577
+TGIF_truth_resimulation	tgif_noise_0.3	joint_evaluable	TADmorph3D (insulation)	1	286	33	7	23910	293	39	0.896551724137931	0.976109215017065	0.934640522875817
+TGIF_truth_resimulation	tgif_noise_0.4	joint_evaluable	TADmorph3D (insulation)	1	291	28	9	24390	300	32	0.912225705329154	0.97	0.940226171243942
+four_class_simulation	baseline	baseline_shared_mask	TADCompare	2	56	77	0	4312	56	0	0.421052631578947	1	0.592592592592593
+four_class_simulation	low_depth_weak_domains	baseline_shared_mask	TADCompare	2	54	151	2	4309	56	0	0.263414634146341	0.964285714285714	0.413793103448276
+TGIF_truth_resimulation	tgif_noise_0.1	baseline_shared_mask	TADCompare	2	269	699	40	25399	309	23	0.277892561983471	0.870550161812298	0.421299921691464
+TGIF_truth_resimulation	tgif_noise_0.2	baseline_shared_mask	TADCompare	2	253	683	42	25331	295	37	0.270299145299145	0.857627118644068	0.411047928513404
+TGIF_truth_resimulation	tgif_noise_0.3	baseline_shared_mask	TADCompare	2	262	728	35	25300	297	35	0.264646464646465	0.882154882154882	0.407148407148407
+TGIF_truth_resimulation	tgif_noise_0.4	baseline_shared_mask	TADCompare	2	265	754	41	25342	306	26	0.260058881256133	0.866013071895425	0.4
+four_class_simulation	baseline	full_input	TADCompare	2	56	77	0	4312	56	0	0.421052631578947	1	0.592592592592593
+four_class_simulation	low_depth_weak_domains	full_input	TADCompare	2	54	151	2	4312	56	0	0.263414634146341	0.964285714285714	0.413793103448276
+TGIF_truth_resimulation	tgif_noise_0.1	full_input	TADCompare	2	287	721	45	25602	332	0	0.284722222222222	0.864457831325301	0.428358208955224
+TGIF_truth_resimulation	tgif_noise_0.2	full_input	TADCompare	2	283	711	49	25602	332	0	0.284708249496982	0.852409638554217	0.42684766214178
+TGIF_truth_resimulation	tgif_noise_0.3	full_input	TADCompare	2	288	754	44	25602	332	0	0.276391554702495	0.867469879518072	0.419213973799127
+TGIF_truth_resimulation	tgif_noise_0.4	full_input	TADCompare	2	287	785	45	25602	332	0	0.267723880597015	0.864457831325301	0.408831908831909
+four_class_simulation	baseline	joint_evaluable	TADCompare	2	56	74	0	4072	56	0	0.430769230769231	1	0.602150537634409
+four_class_simulation	low_depth_weak_domains	joint_evaluable	TADCompare	2	49	144	2	4029	51	5	0.253886010362694	0.96078431372549	0.401639344262295
+TGIF_truth_resimulation	tgif_noise_0.1	joint_evaluable	TADCompare	2	259	660	38	23211	297	35	0.281828073993471	0.872053872053872	0.425986842105263
+TGIF_truth_resimulation	tgif_noise_0.2	joint_evaluable	TADCompare	2	247	668	42	23509	289	43	0.269945355191257	0.854671280276817	0.410299003322259
+TGIF_truth_resimulation	tgif_noise_0.3	joint_evaluable	TADCompare	2	258	705	35	23910	293	39	0.26791277258567	0.880546075085324	0.410828025477707
+TGIF_truth_resimulation	tgif_noise_0.4	joint_evaluable	TADCompare	2	260	741	40	24390	300	32	0.25974025974026	0.866666666666667	0.399692544196772
+four_class_simulation	baseline	baseline_shared_mask	TADmorph3D (insulation)	2	56	0	0	4312	56	0	1	1	1
+four_class_simulation	low_depth_weak_domains	baseline_shared_mask	TADmorph3D (insulation)	2	56	0	0	4309	56	0	1	1	1
+TGIF_truth_resimulation	tgif_noise_0.1	baseline_shared_mask	TADmorph3D (insulation)	2	292	29	17	25399	309	23	0.909657320872274	0.944983818770227	0.926984126984127
+TGIF_truth_resimulation	tgif_noise_0.2	baseline_shared_mask	TADmorph3D (insulation)	2	282	32	13	25331	295	37	0.898089171974522	0.955932203389831	0.926108374384236
+TGIF_truth_resimulation	tgif_noise_0.3	baseline_shared_mask	TADmorph3D (insulation)	2	286	33	11	25300	297	35	0.896551724137931	0.962962962962963	0.928571428571429
+TGIF_truth_resimulation	tgif_noise_0.4	baseline_shared_mask	TADmorph3D (insulation)	2	292	27	14	25342	306	26	0.915360501567398	0.954248366013072	0.9344
+four_class_simulation	baseline	full_input	TADmorph3D (insulation)	2	56	0	0	4312	56	0	1	1	1
+four_class_simulation	low_depth_weak_domains	full_input	TADmorph3D (insulation)	2	56	0	0	4312	56	0	1	1	1
+TGIF_truth_resimulation	tgif_noise_0.1	full_input	TADmorph3D (insulation)	2	294	27	38	25602	332	0	0.91588785046729	0.885542168674699	0.900459418070444
+TGIF_truth_resimulation	tgif_noise_0.2	full_input	TADmorph3D (insulation)	2	288	26	44	25602	332	0	0.917197452229299	0.867469879518072	0.891640866873065
+TGIF_truth_resimulation	tgif_noise_0.3	full_input	TADmorph3D (insulation)	2	292	27	40	25602	332	0	0.915360501567398	0.879518072289157	0.897081413210445
+TGIF_truth_resimulation	tgif_noise_0.4	full_input	TADmorph3D (insulation)	2	292	27	40	25602	332	0	0.915360501567398	0.879518072289157	0.897081413210445
+four_class_simulation	baseline	joint_evaluable	TADmorph3D (insulation)	2	56	0	0	4072	56	0	1	1	1
+four_class_simulation	low_depth_weak_domains	joint_evaluable	TADmorph3D (insulation)	2	51	5	0	4029	51	5	0.910714285714286	1	0.953271028037383
+TGIF_truth_resimulation	tgif_noise_0.1	joint_evaluable	TADmorph3D (insulation)	2	290	31	7	23211	297	35	0.903426791277259	0.976430976430976	0.938511326860841
+TGIF_truth_resimulation	tgif_noise_0.2	joint_evaluable	TADmorph3D (insulation)	2	282	32	7	23509	289	43	0.898089171974522	0.975778546712803	0.935323383084577
+TGIF_truth_resimulation	tgif_noise_0.3	joint_evaluable	TADmorph3D (insulation)	2	286	33	7	23910	293	39	0.896551724137931	0.976109215017065	0.934640522875817
+TGIF_truth_resimulation	tgif_noise_0.4	joint_evaluable	TADmorph3D (insulation)	2	291	28	9	24390	300	32	0.912225705329154	0.97	0.940226171243942

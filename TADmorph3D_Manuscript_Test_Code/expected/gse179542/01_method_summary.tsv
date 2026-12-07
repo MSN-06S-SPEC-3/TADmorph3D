@@ -1,0 +1,4 @@
+chr	method	status_1d	status_3d	called_boundaries	geometry_events	significant_cis_contacts	contacts_assigned_to_events
+8	TADmorph3D geometry_only	ok	ok	184	56	51	37
+8	TADmorph3D insulation	ok	ok	44	19	51	44
+8	TADCompare native	ok	not_run	121	NA	NA	NA

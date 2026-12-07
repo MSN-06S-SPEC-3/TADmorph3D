@@ -1,0 +1,11 @@
+condition	truth_class	truth_windows	evaluable_windows	exact_recovered	same_event_all_ops	truth_operations	recovered_operations	false_change_in_null
+baseline	complex	8	8	8	8	16	16	0
+low_depth_weak_domains	complex	8	6	5	5	16	14	0
+baseline	fusion	8	8	8	8	8	8	0
+low_depth_weak_domains	fusion	8	8	8	8	8	8	0
+baseline	separation	8	8	8	8	8	8	0
+low_depth_weak_domains	separation	8	8	8	8	8	8	0
+baseline	shift	8	8	8	8	8	8	0
+low_depth_weak_domains	shift	8	5	5	5	8	5	0
+baseline	unchanged	8	8	8	0	0	0	0
+low_depth_weak_domains	unchanged	8	8	8	0	0	0	0
