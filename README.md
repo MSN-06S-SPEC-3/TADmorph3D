@@ -7,9 +7,7 @@ TADmorph3D is an R package for comparing topologically associating domain (TAD) 
 
 ## How it works
 
-<!-- FIGURE 1 — insert here:
-![Four event classes between shared anchors in two Hi-C maps](man/figures/01-event-geometry.png)
--->
+<img width="1160" height="724" alt="01-event-geometry" src="https://github.com/user-attachments/assets/3800268b-4f32-4309-9a85-cd43be940548" />
 
 SpectralTAD calls level-1 domains independently in each map. TADmorph3D compares boundaries within their shared domain coverage. The default `geometry_only` mode uses SpectralTAD boundary coordinates. The `insulation` mode screens candidate coordinates using local contact insulation at two window scales. Both modes use the same geometric matching and event classification.
 
@@ -107,35 +105,25 @@ Use `?RunTADmorph3D` for the full argument list. Choose `boundary_evidence = "in
 
 Contact maps were resimulated at 40 kb using published TGIF boundary truth. Called coordinates were matched exactly and one-to-one to truth. At the default thresholds used in the benchmark, insulation-supported TADmorph3D achieved **89.9% precision and 86.1% recall**, and native TADCompare achieved **27.7% precision and 86.0% recall**. The threshold scan includes TADCompare with and without calls labelled `Strength Change`. These are boundary-coordinate metrics under the tested simulation conditions.
 
-<!-- FIGURE 2 — insert here:
-![Pooled precision–recall traces on TGIF-based simulations](man/figures/02-tgif-precision-recall.png)
--->
+<img width="2048" height="1492" alt="02-tgif-precision-recall" src="https://github.com/user-attachments/assets/4a62703d-f515-4e40-b714-1f80c33e3d4d" />
 
 ### Four-class event recovery
 
 At 50 kb, the insulation-supported mode exactly recovered **32 of 32** changed windows at baseline and **26 of 32** with lower depth and weaker domain contrast. In the latter condition it recovered **8/8 fusions**, **8/8 separations**, **5/8 shifts** and **5/8 complex events**. Exact recovery required the correct class and all prespecified boundary operations at their expected coordinates, without extra calls in the window.
 
-<!-- FIGURE 3 — insert here:
-![Strict event recovery by class in two simulation conditions](man/figures/03-strict-event-recovery.png)
--->
+<img width="2975" height="1435" alt="03-strict-event-recovery" src="https://github.com/user-attachments/assets/c7ee6815-d770-45b2-bd61-cc76fe89728c" />
 
 ### Real-data case study
 
 In pooled HCT116 chromosome 8 maps, an illustrative fusion event at **109.90 Mb** linked a lost boundary to **three significantly increased crossing contacts** after CTCF depletion. The insulation score decreased from **0.72 to 0.13** at that coordinate. This selected locus illustrates how to inspect an event and trace its contact links in real data. The comparison uses pooled maps and is descriptive.
 
-<!-- FIGURE 4 — insert here:
-![Hi-C maps, insulation profiles and linked crossing contacts around the HCT116 fusion event](man/figures/04-hct116-ctcf-depletion.png)
--->
+<img width="5530" height="3237" alt="04-hct116-ctcf-depletion" src="https://github.com/user-attachments/assets/f8029b52-7bfa-44e1-8d2c-2ea173f9f1b1" />
 
 ### Additional benchmark plots
 
-<!-- FIGURE S1 — insert here:
-![TGIF precision–recall traces at four noise levels](man/figures/S1-tgif-precision-recall-by-noise.png)
--->
+<img width="3150" height="2625" alt="S1-tgif-precision-recall-by-noise" src="https://github.com/user-attachments/assets/2accbff0-e3cd-457c-b942-eceb975e9071" />
 
-<!-- FIGURE S2 — insert here:
-![Boundary-coordinate performance in the four-event simulations](man/figures/S2-synthetic-boundary-recovery.png)
--->
+<img width="3253" height="1503" alt="S2-synthetic-boundary-recovery" src="https://github.com/user-attachments/assets/91f1d2fe-0de9-4a9c-a19e-6250659e4976" />
 
 ## Reproduce the manuscript figures
 
