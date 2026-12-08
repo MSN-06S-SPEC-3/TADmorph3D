@@ -116,7 +116,8 @@ At 50 kb, the insulation-supported mode exactly recovered **32 of 32** changed w
 
 In pooled HCT116 chromosome 8 maps, an illustrative fusion event at **109.90 Mb** linked a lost boundary to **three significantly increased crossing contacts** after CTCF depletion. The insulation score decreased from **0.72 to 0.13** at that coordinate. This selected locus illustrates how to inspect an event and trace its contact links in real data. The comparison uses pooled maps and is descriptive.
 
-<img width="5530" height="3237" alt="04-hct116-ctcf-depletion" src="https://github.com/user-attachments/assets/f8029b52-7bfa-44e1-8d2c-2ea173f9f1b1" />
+<img width="4200" height="2460" alt="Fig_GSE179542_aligned_scales" src="https://github.com/user-attachments/assets/1ffbd426-8383-4e90-8cf0-f1c2cdefc750" />
+
 
 ### Additional benchmark plots
 
