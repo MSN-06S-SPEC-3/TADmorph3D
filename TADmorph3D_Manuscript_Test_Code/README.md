@@ -1,32 +1,36 @@
 # TADmorph3D manuscript reproduction code
 
-对应最新版 TADmorph3D Software Article。解压后进入本目录运行下列命令。模拟矩阵由脚本按固定随机种子重新生成。主脚本和原始 .hic 文件需要单独准备。
+This directory contains the scripts used to reproduce the TADmorph3D software article. Run the commands below from this directory. The simulation scripts regenerate contact matrices using fixed random seeds. Obtain the pinned analysis script and the original Hi-C files separately.
 
-## 脚本和图表
+## Scripts and manuscript outputs
 
-| 正文内容 | 脚本 | 主要输出 |
-|---|---|---|
-| Fig. 1 四类几何事件示意 | `schematic/draw_geometry.py` | `event-geometry.svg` |
-| Fig. 2 与 Fig. S1，整体及四档噪声的 PR 曲线 | `insulation_vs_TADCompare/scan_PR_TADCompare_call_types.R` | `Fig_PR_type_sensitivity_pooled`、`Fig_PR_type_sensitivity_by_noise`，及完整调用的独立曲线 |
-| Table 1 与候选范围分析 | `insulation_vs_TADCompare/diagnose_TADCompare_gap.R` 和 `build_table_1.R` | `Table_1.tsv`、未匹配坐标、`pre_tads` 漏检分类 |
-| Fig. 3 与 Fig. S2，严格四分类恢复及坐标恢复 | `insulation_vs_TADCompare/benchmark_insulation_vs_TADCompare.R` | `Fig3_TADmorph3D_strict_event_recovery`、`Fig2_synthetic_boundary_detection_full_input_tol0bin`、`10_strict_event_recovery.tsv` |
-| Fig. 4，HCT116 CTCF 耗竭案例 | `gse179542/run_GSE179542_real_validation.R` 和 `plot_GSE179542_aligned_scales.R` | 染色体汇总、坐标一致性、位点关联互作、`Fig_GSE179542_aligned_scales.pdf` |
-| 基础回归测试 | `tests/test_pipeline_synthetic.R` | 检查几何匹配、互作归属和可选 cCRE 模块 |
+| Manuscript item | Script | Main outputs |
+| --- | --- | --- |
+| Fig. 1. Schematic of the four geometric event classes | `schematic/draw_geometry.py` | `event-geometry.svg` |
+| Fig. 2 and Fig. S1. Pooled and noise-stratified precision–recall curves | `insulation_vs_TADCompare/scan_PR_TADCompare_call_types.R` | `Fig_PR_type_sensitivity_pooled`, `Fig_PR_type_sensitivity_by_noise`, and separate curves for the full call sets |
+| Table 1 and candidate-boundary analysis | `insulation_vs_TADCompare/diagnose_TADCompare_gap.R` and `insulation_vs_TADCompare/build_table_1.R` | `Table_1.tsv`, unmatched coordinates, and a breakdown of true changes missed in the `pre_tads` analysis |
+| Fig. 3 and Fig. S2. Strict four-class event recovery and boundary-coordinate recovery | `insulation_vs_TADCompare/benchmark_insulation_vs_TADCompare.R` | `Fig3_TADmorph3D_strict_event_recovery`, `Fig2_synthetic_boundary_detection_full_input_tol0bin`, and `10_strict_event_recovery.tsv` |
+| Fig. 4. HCT116 CTCF depletion case study | `gse179542/run_GSE179542_real_validation.R` and `gse179542/plot_GSE179542_aligned_scales.R` | Chromosome-level summaries, coordinate agreement, locus-associated contacts, and `Fig_GSE179542_aligned_scales.pdf` |
+| Basic regression checks | `tests/test_pipeline_synthetic.R` | Checks for geometric matching, event–contact assignment, and optional cCRE annotation |
 
-`scan_PR_insulation_vs_TADCompare.R` 提供仅运行完整调用比较时使用的入口。正文 Fig. 2 和 Fig. S1 采用同时包含 Strength Change 排除分析的三条曲线。 `expected/` 保留稿件所用的对照结果表，其中包括 Fig. 2 的 PR 点、Table 1 的数据来源、严格事件恢复统计和真实数据的染色体摘要。TGIF 参考坐标与真值位于 `insulation_vs_TADCompare/TGIF_reference/`，来源和许可见同目录的 `PROVENANCE.txt`。
+Use `scan_PR_insulation_vs_TADCompare.R` to compare the full call sets. Fig. 2 and Fig. S1 show three curves, including the sensitivity analysis that excludes TADCompare calls labelled `Strength Change`.
 
-## 1. 模拟基准
+The `expected/` directory contains the reference output tables used in the manuscript, including the Fig. 2 PR points, inputs to Table 1, strict event-recovery statistics, and chromosome-level summaries for the real-data case. The TGIF reference coordinates and truth labels are in `insulation_vs_TADCompare/TGIF_reference/`. See that directory's `PROVENANCE.txt` for the source and licence.
 
-准备 R、TADCompare、SpectralTAD、HiCcompare 和 ggplot2。正文 TGIF 分析记录的软件版本为 TADCompare 1.24.0、SpectralTAD 1.30.0、HiCcompare 1.36.0、ggplot2 4.0.4。版本变更可能改变结果。固定随机种子为 2026。
+## 1. Simulation benchmarks
 
-从 [TADssf3D 的论文快照](https://github.com/MSN-06S-SPEC-3/TADssf3D/tree/c4ea2c69826f788ddac467d0795f0afd654ecb8c/R) 单独下载原始 `pipeline.R` 文件。在 R 中可用 `tools::md5sum("D:/TADmorphconstruct/pipeline.R")` 检查。正文使用的 MD5 为 `a8d909fa621f6fb0b12be2a497055020`。请将示例路径改为该快照在本机的路径。
+Install R, TADCompare, SpectralTAD, HiCcompare, and ggplot2. The TGIF benchmark recorded TADCompare 1.24.0, SpectralTAD 1.30.0, HiCcompare 1.36.0, and ggplot2 4.0.4. Results may vary with dependency versions. The random seed is `2026`.
+
+Download `pipeline.R` from the [pinned manuscript snapshot](https://github.com/MSN-06S-SPEC-3/TADmorph3D/tree/c4ea2c69826f788ddac467d0795f0afd654ecb8c/R). Check the unmodified file with `tools::md5sum("D:/TADmorphconstruct/pipeline.R")`. The expected MD5 is `a8d909fa621f6fb0b12be2a497055020`. Replace the example path with the location of that file on your computer.
 
 ```powershell
 Rscript run_manuscript_tests.R quick "D:/TADmorphconstruct/pipeline.R"
 Rscript run_manuscript_tests.R simulation "D:/TADmorphconstruct/pipeline.R"
 ```
 
-`quick` 只跑一组 TGIF 配对、一个噪声档和每种合成条件的一次重复，用于检查依赖和流程。 `simulation` 使用正文设置并将输出写到本目录的 `results/`。如在 RStudio 中分步运行，可将已校验的主脚本复制到 `insulation_vs_TADCompare/pipeline.r`，再运行下列代码。
+The `quick` command runs one TGIF map pair at one noise level and one replicate per synthetic condition to check the dependencies and workflow. The `simulation` command uses the manuscript settings and writes outputs to `results/` under this directory.
+
+To run the analyses separately in RStudio, copy the verified script to `insulation_vs_TADCompare/pipeline.r` and run:
 
 ```r
 source("insulation_vs_TADCompare/benchmark_insulation_vs_TADCompare.R")
@@ -42,16 +46,16 @@ source("insulation_vs_TADCompare/build_table_1.R")
 build_table_1(gap, pr, file.path(gap, "Table_1.tsv"))
 ```
 
-如只需从正文数据重建 Table 1，可使用下列命令。
+To rebuild Table 1 from the manuscript's reference outputs, run:
 
 ```r
 source("insulation_vs_TADCompare/build_table_1.R")
 build_table_1("expected/tgif_candidates", "expected/tgif_pr", "Table_1.tsv")
 ```
 
-## 2. Figure 4 真实数据
+## 2. HCT116 case study for Fig. 4
 
-安装支持 `boundary_evidence` 参数的 TADmorph3D 包及其依赖，以及 strawr 和 TADCompare。准备 [GSE179542](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE179542) 的两个合并矩阵，并保持原文件名。
+Install the TADmorph3D package version that supports the `boundary_evidence` argument, its dependencies, strawr, and TADCompare. Download the two pooled matrices from [GSE179542](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE179542) and retain their original names.
 
 - `GSE179542_Con_HiC.combined.hic`
 - `GSE179542_IAA_HiC.combined.hic`
@@ -60,7 +64,7 @@ build_table_1("expected/tgif_candidates", "expected/tgif_pr", "Table_1.tsv")
 Rscript run_manuscript_tests.R gse179542 "D:/GSE"
 ```
 
-分析固定为 chr8、50 kb、control → depletion，输出写入数据目录下的 `results/`。正文图使用事件 `8_EV00015`、边界 `109900000` bp。分开运行时，可将 `run_GSE179542_validation()` 的返回路径作为绘图函数的 `run_dir`，或直接使用已有的完整结果目录。
+The analysis compares control and CTCF-depleted Hi-C maps on chromosome 8 at 50 kb resolution, with control as the reference. Outputs are written to `results/` under the data directory. Fig. 4 shows event `8_EV00015` and the boundary at `109900000` bp. To run the analysis and plotting separately, pass the output path returned by `run_GSE179542_validation()` as `run_dir`. You can also supply an existing, complete results directory.
 
 ```r
 source("gse179542/run_GSE179542_real_validation.R")
@@ -71,11 +75,11 @@ plot_GSE179542_aligned_scales(
 )
 ```
 
-## 3. 基础检查与示意图
+## 3. Basic regression checks and schematic
 
 ```powershell
 Rscript tests/test_pipeline_synthetic.R "D:/TADmorphconstruct/pipeline.R"
 python schematic/draw_geometry.py
 ```
 
-基础检查中的 cCRE 分支需要 IRanges 和 S4Vectors。Figure 1 脚本仅使用 Python 标准库。
+The optional cCRE checks require IRanges and S4Vectors. The Fig. 1 drawing script uses the Python standard library.
