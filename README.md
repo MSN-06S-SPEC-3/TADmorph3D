@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35971220/README.md)
 # TADmorph3D
 
 TADmorph3D is an R package for comparing topologically associating domain (TAD) boundaries between two Hi-C maps. It matches boundaries one-to-one, classifies local changes as fusion, separation, shift or complex rearrangement, and links altered boundaries to specific differential cis contacts. Boundary events remain in the output when no significant differential contacts are detected. Optional candidate cis-regulatory element (cCRE) annotation summarizes overlap and enrichment near changed boundaries.
@@ -127,9 +126,9 @@ In pooled HCT116 chromosome 8 maps, an illustrative fusion event at **109.90 Mb*
 
 ## Reproduce the manuscript figures
 
-The manuscript reproduction bundle belongs in `reproducibility/` at the repository root. See `reproducibility/README.md` for the pinned software snapshot and checksum, dependency versions, TGIF truth files, commands and expected outputs for the manuscript figures and Table 1. The installed-package regression checks live in the root `tests/` directory.
+The manuscript reproduction bundle belongs in `TADmorph3D_Manuscript_Test_Code/` at the repository root. See `TADmorph3D_Manuscript_Test_Code/README.md` for the pinned software snapshot and checksum, dependency versions, TGIF truth files, commands and expected outputs for the manuscript figures and Table 1. The installed-package regression checks live in the root `tests/` directory.
 
-From `reproducibility/`, run the quick simulation first to check the environment. Then run the full simulation benchmark or the HCT116 case study. Replace the example paths with the local path to the pinned `pipeline.R` and the folder containing the two GEO maps.
+From `TADmorph3D_Manuscript_Test_Code/`, run the quick simulation first to check the environment. Then run the full simulation benchmark or the HCT116 case study. Replace the example paths with the local path to the pinned `pipeline.R` and the folder containing the two GEO maps.
 
 ```bash
 Rscript run_manuscript_tests.R quick /path/to/pipeline.R
